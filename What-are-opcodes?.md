@@ -4,7 +4,7 @@ Opcodes are Scratch's internal way of representing lists, variables and blocks i
 
 Still confused? Fair enough. Let me demonstrate with an *example*.
 
-Take this snippet of code; `{"opcode":"motion_gotoxy","next":"!*Nt,,6~#,L;4HM`G6`9","parent":"3dU46Yvm)HjoO{O`~~`y","inputs":{"X":[1,[4,"0"]],"Y":[1,[4,"0"]]},"fields":{},"shadow":false,"topLevel":false},"!*Nt,,6~#,L;4HM`G6`9":`
+Take this snippet of code (the angled backslashes have been replaced with apostrophes to not mess with the formatting); `{"opcode":"motion_gotoxy","next":"!*Nt,,6~#,L;4HM'G6'9","parent":"3dU46Yvm)HjoO{O'~~'y","inputs":{"X":[1,[4,"0"]],"Y":[1,[4,"0"]]},"fields":{},"shadow":false,"topLevel":false},"!*Nt,,6~#,L;4HM'G6'9":`
 
 Ok, I know this looks very confusing, but follow along, ok?
 
