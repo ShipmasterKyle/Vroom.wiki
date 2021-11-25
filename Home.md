@@ -1,0 +1,2 @@
+You made it to the Vroom wiki!
+This sets out to do what Leopard and sb-edit didn't for us; provide clear and easy to understand documentation so that if you need to, *you* can implement Vroom into your projects!
