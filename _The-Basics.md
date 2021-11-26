@@ -1,0 +1,1 @@
+This section documents the very basics of how the .sb3 format works, and everything else you need to know about how Scratch internally stores projects.
