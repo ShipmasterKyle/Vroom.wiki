@@ -6,13 +6,10 @@ Starting off, we have data; lists and variables. To wrap your head around this, 
 
 In JS, you can create classes, which can have some variables in them. Take this example;
 
-`const Car = {` 
-
-    `maxSpeed = 100,`
-
-    `yearOfProd = 1978`
-
-`};`
+`const Car = { 
+    maxSpeed = 100,
+    yearOfProd = 1978
+};`
 
 We've created a class called 'Car' with two variables; maxSpeed and yearOfProd. Now say we're in a different file. We can create an object based on this class like so;
 
@@ -20,8 +17,7 @@ We've created a class called 'Car' with two variables; maxSpeed and yearOfProd. 
 
 myCar is now an object; it's an instance of the Car class. We can now change the values of the variables, and they'll update *locally*. *Locally*. That's the key word here. Say if we change maxSpeed in myCar to 200, and then we do this;
 
-`let briansCar = Object.create(Car);`
-
+`let briansCar = Object.create(Car);
 `console.log(briansCar.maxSpeed);`
 
 If we run this, we'll *still get 100.* This is why OOP is so powerful; we don't need to constantly create variables. We can declare them once, then have many different instances of an object running at once, while only having code affect *one*. Now, back to Vroom.
